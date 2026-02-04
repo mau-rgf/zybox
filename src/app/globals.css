@@ -1,10 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 @import "tailwindcss";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
-
-/* Fonte Inter do Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 @theme inline {
   --color-background: var(--background);
@@ -50,10 +49,8 @@
 }
 
 :root {
-  /* Estilo Zara - Minimalista */
   --radius: 0;
 
-  /* Cores principais - Paleta Zara */
   --background: oklch(1 0 0);
   --foreground: oklch(0 0 0);
 
@@ -81,14 +78,12 @@
   --input: oklch(0.9 0 0);
   --ring: oklch(0 0 0);
 
-  /* Charts */
   --chart-1: oklch(0 0 0);
   --chart-2: oklch(0.3 0 0);
   --chart-3: oklch(0.5 0 0);
   --chart-4: oklch(0.7 0 0);
   --chart-5: oklch(0.85 0 0);
 
-  /* Sidebar */
   --sidebar: oklch(1 0 0);
   --sidebar-foreground: oklch(0 0 0);
   --sidebar-primary: oklch(0 0 0);
@@ -149,7 +144,6 @@
     letter-spacing: 0.01em;
   }
 
-  /* Estilo Zara para links com underline */
   .zara-link {
     @apply relative inline-block;
   }
@@ -163,19 +157,16 @@
     @apply w-full;
   }
 
-  /* Títulos estilo Zara */
   .zara-heading {
     @apply uppercase tracking-wider font-normal;
   }
 
-  /* Botão outline estilo Zara */
   .zara-button {
     @apply border border-foreground bg-transparent text-foreground
            px-8 py-3 uppercase tracking-wider text-sm font-normal
            transition-all duration-300 hover:bg-foreground hover:text-background;
   }
 
-  /* Botão filled estilo Zara */
   .zara-button-filled {
     @apply border border-foreground bg-foreground text-background
            px-8 py-3 uppercase tracking-wider text-sm font-normal
@@ -183,7 +174,6 @@
   }
 }
 
-/* Scrollbar minimalista */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
